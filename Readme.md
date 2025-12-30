@@ -266,7 +266,7 @@ Always consult a qualified legal professional.
 
 * GitHub: [https://github.com/RohitKChoudhary](https://github.com/RohitKChoudhary)
 * LinkedIn: [https://www.linkedin.com/in/rohit-kumar-49a1a9331](https://www.linkedin.com/in/rohit-kumar-49a1a9331)
-* Hugging Face: *(add model + space links here)*
+* Hugging Face: [https://huggingface.co/spaces/RohitKchoudhary/Privacy-Shield-AI](https://huggingface.co/spaces/RohitKchoudhary/Privacy-Shield-AI)
 
 ---
 
